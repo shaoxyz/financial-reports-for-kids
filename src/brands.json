@@ -750,5 +750,11 @@
     "query": "Dollar Tree, Inc.",
     "color": "#008755",
     "marketSymbol": "NASDAQ:DLTR"
+  },
+  "Workday": {
+    "company": "Workday",
+    "query": "Workday, Inc.",
+    "color": "#0875C1",
+    "marketSymbol": "NASDAQ:WDAY"
   }
 }
