@@ -6,7 +6,7 @@
     "slug": "Smucker",
     "industry": "包装食品与宠物食品制造"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-11-30T02:02:56.076Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
