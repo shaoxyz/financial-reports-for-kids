@@ -756,5 +756,11 @@
     "query": "Workday, Inc.",
     "color": "#0875C1",
     "marketSymbol": "NASDAQ:WDAY"
+  },
+  "Smucker": {
+    "company": "J.M. Smucker",
+    "query": "The J. M. Smucker Company",
+    "color": "#6B203D",
+    "marketSymbol": "NYSE:SJM"
   }
 }
