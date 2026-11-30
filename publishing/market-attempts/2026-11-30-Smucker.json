@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-11-30",
+    "slug": "Smucker",
+    "industry": "包装食品与宠物食品制造"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-11-30T02:02:56.076Z",
+  "reason": "new-attempt"
+}
