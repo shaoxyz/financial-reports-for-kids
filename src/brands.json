@@ -762,5 +762,11 @@
     "query": "The J. M. Smucker Company",
     "color": "#6B203D",
     "marketSymbol": "NYSE:SJM"
+  },
+  "Rubrik": {
+    "company": "Rubrik",
+    "query": "Rubrik, Inc.",
+    "color": "#203B74",
+    "marketSymbol": "NYSE:RBRK"
   }
 }
