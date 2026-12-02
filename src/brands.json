@@ -768,5 +768,11 @@
     "query": "Rubrik, Inc.",
     "color": "#203B74",
     "marketSymbol": "NYSE:RBRK"
+  },
+  "Vestis": {
+    "company": "Vestis",
+    "query": "Vestis Corporation",
+    "color": "#A83A14",
+    "marketSymbol": "NYSE:VSTS"
   }
 }
