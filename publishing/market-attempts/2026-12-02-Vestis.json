@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-02",
+    "slug": "Vestis",
+    "industry": "企业制服租赁与工业洗涤配送"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-02T02:09:35.145Z",
+  "reason": "new-attempt"
+}
