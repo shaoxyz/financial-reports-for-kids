@@ -6,7 +6,7 @@
     "slug": "Vestis",
     "industry": "企业制服租赁与工业洗涤配送"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-02T02:09:35.145Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
