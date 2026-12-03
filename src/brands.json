@@ -774,5 +774,11 @@
     "query": "Vestis Corporation",
     "color": "#A83A14",
     "marketSymbol": "NYSE:VSTS"
+  },
+  "FiveBelow": {
+    "company": "Five Below",
+    "query": "Five Below, Inc.",
+    "color": "#183B84",
+    "marketSymbol": "NASDAQ:FIVE"
   }
 }
