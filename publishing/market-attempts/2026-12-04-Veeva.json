@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-04",
+    "slug": "Veeva",
+    "industry": "生命科学行业云软件"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-04T02:11:41.151Z",
+  "reason": "new-attempt"
+}
