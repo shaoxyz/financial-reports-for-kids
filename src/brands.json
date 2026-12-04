@@ -780,5 +780,11 @@
     "query": "Five Below, Inc.",
     "color": "#183B84",
     "marketSymbol": "NASDAQ:FIVE"
+  },
+  "Veeva": {
+    "company": "Veeva Systems",
+    "query": "Veeva Systems Inc.",
+    "color": "#9E3C11",
+    "marketSymbol": "NYSE:VEEV"
   }
 }
