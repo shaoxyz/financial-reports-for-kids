@@ -786,5 +786,11 @@
     "query": "Veeva Systems Inc.",
     "color": "#9E3C11",
     "marketSymbol": "NYSE:VEEV"
+  },
+  "CooperCompanies": {
+    "company": "CooperCompanies",
+    "query": "The Cooper Companies",
+    "color": "#17604D",
+    "marketSymbol": "NASDAQ:COO"
   }
 }
