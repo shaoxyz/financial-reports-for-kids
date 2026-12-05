@@ -6,7 +6,7 @@
     "slug": "CooperCompanies",
     "industry": "眼视光及妇科、生殖医疗器械"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-05T02:01:39.221Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
