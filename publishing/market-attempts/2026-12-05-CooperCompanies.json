@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-05",
+    "slug": "CooperCompanies",
+    "industry": "眼视光及妇科、生殖医疗器械"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-05T02:01:39.221Z",
+  "reason": "new-attempt"
+}
