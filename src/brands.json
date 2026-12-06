@@ -792,5 +792,11 @@
     "query": "The Cooper Companies",
     "color": "#17604D",
     "marketSymbol": "NASDAQ:COO"
+  },
+  "UltaBeauty": {
+    "company": "Ulta Beauty",
+    "query": "Ulta Beauty",
+    "color": "#8A2851",
+    "marketSymbol": "NASDAQ:ULTA"
   }
 }
