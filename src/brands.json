@@ -798,5 +798,11 @@
     "query": "Ulta Beauty",
     "color": "#8A2851",
     "marketSymbol": "NASDAQ:ULTA"
+  },
+  "Argan": {
+    "company": "Argan",
+    "query": "Argan Inc",
+    "color": "#235881",
+    "marketSymbol": "NYSE:AGX"
   }
 }
