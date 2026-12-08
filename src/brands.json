@@ -804,5 +804,11 @@
     "query": "Argan Inc",
     "color": "#235881",
     "marketSymbol": "NYSE:AGX"
+  },
+  "OilDri": {
+    "company": "Oil-Dri",
+    "query": "Oil-Dri Corporation of America",
+    "color": "#23664D",
+    "marketSymbol": "NYSE:ODC"
   }
 }
