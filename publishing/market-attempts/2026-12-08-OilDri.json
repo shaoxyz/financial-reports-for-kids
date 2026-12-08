@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-08",
+    "slug": "OilDri",
+    "industry": "吸附矿物开采与加工"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-08T01:58:48.498Z",
+  "reason": "new-attempt"
+}
