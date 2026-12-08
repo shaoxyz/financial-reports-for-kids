@@ -6,7 +6,7 @@
     "slug": "OilDri",
     "industry": "吸附矿物开采与加工"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-08T01:58:48.498Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
