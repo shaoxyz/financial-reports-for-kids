@@ -6,7 +6,7 @@
     "slug": "Caseys",
     "industry": "加油站便利零售与现制餐饮"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-09T02:05:28.949Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
