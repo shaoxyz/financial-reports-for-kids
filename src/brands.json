@@ -810,5 +810,11 @@
     "query": "Oil-Dri Corporation of America",
     "color": "#23664D",
     "marketSymbol": "NYSE:ODC"
+  },
+  "Caseys": {
+    "company": "Casey’s",
+    "query": "Casey's General Stores",
+    "color": "#942B35",
+    "marketSymbol": "NASDAQ:CASY"
   }
 }
