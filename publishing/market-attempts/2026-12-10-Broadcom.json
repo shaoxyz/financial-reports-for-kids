@@ -6,7 +6,7 @@
     "slug": "Broadcom",
     "industry": "半导体与基础软件"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-10T02:06:52.952Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
