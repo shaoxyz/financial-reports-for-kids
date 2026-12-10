@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-10",
+    "slug": "Broadcom",
+    "industry": "半导体与基础软件"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-10T02:06:52.952Z",
+  "reason": "new-attempt"
+}
