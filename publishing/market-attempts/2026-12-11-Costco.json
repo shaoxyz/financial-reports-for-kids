@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-11",
+    "slug": "Costco",
+    "industry": "会员制仓储零售"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-11T02:03:05.506Z",
+  "reason": "new-attempt"
+}
