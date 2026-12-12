@@ -6,7 +6,7 @@
     "slug": "PlanetLabs",
     "industry": "商业地球观测数据"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-12T02:08:04.605Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
