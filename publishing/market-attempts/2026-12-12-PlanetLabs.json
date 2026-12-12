@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-12",
+    "slug": "PlanetLabs",
+    "industry": "商业地球观测数据"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-12T02:08:04.605Z",
+  "reason": "new-attempt"
+}
