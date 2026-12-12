@@ -816,5 +816,11 @@
     "query": "Casey's General Stores",
     "color": "#942B35",
     "marketSymbol": "NASDAQ:CASY"
+  },
+  "PlanetLabs": {
+    "company": "Planet Labs",
+    "query": "Planet Labs PBC",
+    "color": "#12695C",
+    "marketSymbol": "NYSE:PL"
   }
 }
