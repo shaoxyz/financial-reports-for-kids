@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-14",
+    "slug": "AMREP",
+    "industry": "土地开发与住宅建造"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-14T02:04:07.941Z",
+  "reason": "new-attempt"
+}
