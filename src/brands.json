@@ -828,5 +828,11 @@
     "query": "Johnson Outdoors Inc.",
     "color": "#18443E",
     "marketSymbol": "NASDAQ:JOUT"
+  },
+  "AMREP": {
+    "company": "AMREP",
+    "query": "AMREP Corporation",
+    "color": "#184E47",
+    "marketSymbol": "NYSE:AXR"
   }
 }
