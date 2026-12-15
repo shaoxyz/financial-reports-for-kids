@@ -834,5 +834,11 @@
     "query": "AMREP Corporation",
     "color": "#184E47",
     "marketSymbol": "NYSE:AXR"
+  },
+  "KestraMedical": {
+    "company": "Kestra Medical Technologies",
+    "query": "Kestra Medical Technologies Ltd.",
+    "color": "#174C74",
+    "marketSymbol": "NASDAQ:KMTS"
   }
 }
