@@ -6,7 +6,7 @@
     "slug": "KestraMedical",
     "industry": "可穿戴医疗设备租赁"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-15T01:59:44.228Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
