@@ -840,5 +840,11 @@
     "query": "Kestra Medical Technologies Ltd.",
     "color": "#174C74",
     "marketSymbol": "NASDAQ:KMTS"
+  },
+  "ABM": {
+    "company": "ABM Industries",
+    "query": "ABM Industries Incorporated",
+    "color": "#075C9D",
+    "marketSymbol": "NYSE:ABM"
   }
 }
