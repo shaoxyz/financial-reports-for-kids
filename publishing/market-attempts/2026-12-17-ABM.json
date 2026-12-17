@@ -6,7 +6,7 @@
     "slug": "ABM",
     "industry": "设施管理与工程服务"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-17T02:02:23.827Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
