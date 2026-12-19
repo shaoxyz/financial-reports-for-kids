@@ -846,5 +846,11 @@
     "query": "ABM Industries Incorporated",
     "color": "#075C9D",
     "marketSymbol": "NYSE:ABM"
+  },
+  "Darden": {
+    "company": "Darden Restaurants",
+    "query": "Darden Restaurants Inc",
+    "color": "#234B35",
+    "marketSymbol": "NYSE:DRI"
   }
 }
