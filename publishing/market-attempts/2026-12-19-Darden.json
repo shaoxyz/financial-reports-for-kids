@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-19",
+    "slug": "Darden",
+    "industry": "全服务连锁餐饮"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-19T02:07:28.196Z",
+  "reason": "new-attempt"
+}
