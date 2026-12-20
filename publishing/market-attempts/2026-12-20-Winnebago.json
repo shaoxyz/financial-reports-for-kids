@@ -6,7 +6,7 @@
     "slug": "Winnebago",
     "industry": "房车与休闲船制造"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-20T02:07:37.793Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
