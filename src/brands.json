@@ -852,5 +852,11 @@
     "query": "Darden Restaurants Inc",
     "color": "#234B35",
     "marketSymbol": "NYSE:DRI"
+  },
+  "Winnebago": {
+    "company": "Winnebago Industries",
+    "query": "Winnebago Industries Inc",
+    "color": "#923529",
+    "marketSymbol": "NYSE:WGO"
   }
 }
