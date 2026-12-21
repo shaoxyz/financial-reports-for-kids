@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-21",
+    "slug": "Accenture",
+    "industry": "企业咨询与技术托管服务"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-21T02:01:56.798Z",
+  "reason": "new-attempt"
+}
