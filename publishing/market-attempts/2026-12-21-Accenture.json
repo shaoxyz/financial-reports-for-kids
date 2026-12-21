@@ -6,7 +6,7 @@
     "slug": "Accenture",
     "industry": "企业咨询与技术托管服务"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-21T02:01:56.798Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
