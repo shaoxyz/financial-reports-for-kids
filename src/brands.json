@@ -858,5 +858,11 @@
     "query": "Winnebago Industries Inc",
     "color": "#923529",
     "marketSymbol": "NYSE:WGO"
+  },
+  "Ennis": {
+    "company": "Ennis",
+    "query": "Ennis Inc",
+    "color": "#224F76",
+    "marketSymbol": "NYSE:EBF"
   }
 }
