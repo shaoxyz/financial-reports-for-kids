@@ -6,7 +6,7 @@
     "slug": "KBHome",
     "industry": "住宅建造与销售"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-23T02:09:52.205Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
