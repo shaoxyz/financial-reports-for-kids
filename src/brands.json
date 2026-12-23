@@ -864,5 +864,11 @@
     "query": "Ennis Inc",
     "color": "#224F76",
     "marketSymbol": "NYSE:EBF"
+  },
+  "KBHome": {
+    "company": "KB Home",
+    "query": "KB Home",
+    "color": "#184970",
+    "marketSymbol": "NYSE:KBH"
   }
 }
