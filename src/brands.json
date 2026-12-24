@@ -870,5 +870,11 @@
     "query": "KB Home",
     "color": "#184970",
     "marketSymbol": "NYSE:KBH"
+  },
+  "GOWell": {
+    "company": "GOWell Energy Technology",
+    "query": "GOWell Energy Technology",
+    "color": "#14534F",
+    "marketSymbol": "NASDAQ:GOW"
   }
 }
