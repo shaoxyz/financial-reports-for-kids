@@ -6,7 +6,7 @@
     "slug": "GOWell",
     "industry": "油气测井设备与技术服务"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-24T02:05:02.837Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
