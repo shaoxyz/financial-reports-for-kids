@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-25",
+    "slug": "DailyJournal",
+    "industry": "司法机构软件与报刊出版"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-25T02:07:14.493Z",
+  "reason": "new-attempt"
+}
