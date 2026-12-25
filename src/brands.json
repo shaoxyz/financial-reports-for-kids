@@ -876,5 +876,11 @@
     "query": "GOWell Energy Technology",
     "color": "#14534F",
     "marketSymbol": "NASDAQ:GOW"
+  },
+  "DailyJournal": {
+    "company": "Daily Journal Corporation",
+    "query": "Daily Journal Corporation",
+    "color": "#214B6B",
+    "marketSymbol": "NASDAQ:DJCO"
   }
 }
