@@ -6,7 +6,7 @@
     "slug": "DailyJournal",
     "industry": "司法机构软件与报刊出版"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-25T02:07:14.493Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
