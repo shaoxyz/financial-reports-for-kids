@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-26",
+    "slug": "Paychex",
+    "industry": "薪酬与人力资源服务"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-26T01:58:10.639Z",
+  "reason": "new-attempt"
+}
