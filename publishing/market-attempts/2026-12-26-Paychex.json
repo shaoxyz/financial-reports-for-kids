@@ -6,7 +6,7 @@
     "slug": "Paychex",
     "industry": "薪酬与人力资源服务"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-26T01:58:10.639Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
