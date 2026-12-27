@@ -6,7 +6,7 @@
     "slug": "RFIndustries",
     "industry": "通信互连设备与线缆制造"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-27T02:03:08.910Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
