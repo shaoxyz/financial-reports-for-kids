@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-27",
+    "slug": "RFIndustries",
+    "industry": "通信互连设备与线缆制造"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-27T02:03:08.910Z",
+  "reason": "new-attempt"
+}
