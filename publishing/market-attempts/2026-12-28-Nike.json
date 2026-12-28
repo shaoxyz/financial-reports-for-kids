@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-28",
+    "slug": "Nike",
+    "industry": "运动鞋服品牌与渠道"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-28T02:07:54.497Z",
+  "reason": "new-attempt"
+}
