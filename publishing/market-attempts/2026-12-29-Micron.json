@@ -6,7 +6,7 @@
     "slug": "Micron",
     "industry": "半导体存储器制造"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-29T02:08:37.805Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
