@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-29",
+    "slug": "Micron",
+    "industry": "半导体存储器制造"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-29T02:08:37.805Z",
+  "reason": "new-attempt"
+}
