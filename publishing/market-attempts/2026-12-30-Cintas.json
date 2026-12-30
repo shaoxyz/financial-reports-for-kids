@@ -6,7 +6,7 @@
     "slug": "Cintas",
     "industry": "制服租赁、设施与安全服务"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-30T02:04:04.522Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
