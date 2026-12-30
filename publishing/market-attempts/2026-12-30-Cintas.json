@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2026-12-30",
+    "slug": "Cintas",
+    "industry": "制服租赁、设施与安全服务"
+  },
+  "status": "reserved",
+  "attemptedAt": "2026-12-30T02:04:04.522Z",
+  "reason": "new-attempt"
+}
