@@ -888,5 +888,11 @@
     "query": "RF Industries Ltd",
     "color": "#245676",
     "marketSymbol": "NASDAQ:RFIL"
+  },
+  "BridgelineDigital": {
+    "company": "Bridgeline Digital",
+    "query": "Bridgeline Digital Inc",
+    "color": "#075c81",
+    "marketSymbol": "NASDAQ:BLIN"
   }
 }
