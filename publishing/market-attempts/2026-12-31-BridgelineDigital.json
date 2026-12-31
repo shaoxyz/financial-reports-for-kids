@@ -6,7 +6,7 @@
     "slug": "BridgelineDigital",
     "industry": "电商搜索与营销软件"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2026-12-31T02:02:46.398Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
