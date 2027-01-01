@@ -6,7 +6,7 @@
     "slug": "EnergyServicesOfAmerica",
     "industry": "地下管网及工业工程承包"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2027-01-01T02:04:19.773Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
