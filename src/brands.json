@@ -894,5 +894,11 @@
     "query": "Bridgeline Digital Inc",
     "color": "#075c81",
     "marketSymbol": "NASDAQ:BLIN"
+  },
+  "EnergyServicesOfAmerica": {
+    "company": "Energy Services of America",
+    "query": "Energy Services of America Corporation",
+    "color": "#225B4A",
+    "marketSymbol": "NASDAQ:ESOA"
   }
 }
