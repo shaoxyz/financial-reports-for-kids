@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2027-01-01",
+    "slug": "EnergyServicesOfAmerica",
+    "industry": "地下管网及工业工程承包"
+  },
+  "status": "reserved",
+  "attemptedAt": "2027-01-01T02:04:19.773Z",
+  "reason": "new-attempt"
+}
