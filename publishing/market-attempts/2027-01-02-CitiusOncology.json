@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "manifest": {
+    "schemaVersion": 1,
+    "date": "2027-01-02",
+    "slug": "CitiusOncology",
+    "industry": "肿瘤生物制药"
+  },
+  "status": "reserved",
+  "attemptedAt": "2027-01-02T02:04:17.944Z",
+  "reason": "new-attempt"
+}
