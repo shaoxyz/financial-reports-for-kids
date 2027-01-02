@@ -6,7 +6,7 @@
     "slug": "CitiusOncology",
     "industry": "肿瘤生物制药"
   },
-  "status": "reserved",
+  "status": "unavailable",
   "attemptedAt": "2027-01-02T02:04:17.944Z",
-  "reason": "new-attempt"
+  "reason": "api-unavailable"
 }
