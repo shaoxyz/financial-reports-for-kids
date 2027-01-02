@@ -900,5 +900,11 @@
     "query": "Energy Services of America Corporation",
     "color": "#225B4A",
     "marketSymbol": "NASDAQ:ESOA"
+  },
+  "CitiusOncology": {
+    "company": "Citius Oncology",
+    "query": "Citius Oncology Inc",
+    "color": "#195D81",
+    "marketSymbol": "NASDAQ:CTOR"
   }
 }
